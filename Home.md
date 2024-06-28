@@ -1,6 +1,6 @@
 The backbone feedback workflow is under construction and subject to changes
 
-There are five stages:
+There are five possible stages:
 
 - **Todo**: The GBIF team has made the first triage of the issues, we know it is related to the backbone but haven't checked it in depth.
 - **Data provider**: After further investigating the issue, the team identified that it comes from a source dataset, and a request has been sent to the specific data provider.  The source dataset can be either from the base release or the extended-release.
@@ -10,4 +10,11 @@ There are five stages:
 
 
 Examples:
+
+- Issues from a [global scrutinized source that is part of the COL base release](https://www.catalogueoflife.org/data/source-datasets) 
+   > **Todo** -> **Data provider** -> **Fixed COL** -> **Done**
+
+
+- Issues coming from a data source outside the base COL like PLAZI or Zoobank:
+  > **Todo** -> **Data provider** -> **Xrelease** -> **Fixed COL** -> **Done**
 
