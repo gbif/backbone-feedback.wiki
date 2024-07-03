@@ -5,12 +5,10 @@ Idea for standardizing name change feedback. We could capture simple name change
 Example : 
 
 ```json
+// json for auto-checking
 {
-"type": "nameChange",
-"currentName": "Calopteryx splendens (Harris, 1780)",
-"newName": "Calopteryx splendens Waller, 2024",
-"taxonKey": 1427067
-}
+"currentName": "Paradohertya triphasia Bethune-Baker, 1904",
+"proposedName": "Paradohertya trifascia Bethune-Baker, 1904",
 ```
 
 A github action script could then be written to periodically (after a backbone build), to scan the issues to see if the changes have been applied. 
