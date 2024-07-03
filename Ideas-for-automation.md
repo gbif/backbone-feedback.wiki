@@ -9,6 +9,7 @@ Example :
 {
 "currentName": "Paradohertya triphasia Bethune-Baker, 1904",
 "proposedName": "Paradohertya trifascia Bethune-Baker, 1904",
+}
 ```
 
 A github action script could then be written to periodically (after a backbone build), to scan the issues to see if the changes have been applied. 
