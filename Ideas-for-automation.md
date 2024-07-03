@@ -8,7 +8,7 @@ Example :
 // json for auto-checking
 {
 "currentName": "Paradohertya triphasia Bethune-Baker, 1904",
-"proposedName": "Paradohertya trifascia Bethune-Baker, 1904",
+"proposedName": "Paradohertya trifascia Bethune-Baker, 1904"
 }
 ```
 
