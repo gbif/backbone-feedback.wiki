@@ -22,10 +22,22 @@ Working json comment tag for missing syn names.
 ```json 
 // json for auto-checking
 {
-"acceptedName": ""
+"acceptedName": "",
 "synonymName": ""
 }
 ```
 
+### Wrong Group 
+
+
+```json 
+// json for auto-checking
+{
+"currentGroup": "",
+"proposedGroup": ""
+}
+
+
+```
 
  
