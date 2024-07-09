@@ -15,7 +15,7 @@ A github action script could then be written to periodically (after a backbone b
 ```
 
 
-### Missing Synonym 
+### Synonym 
 
 Working json comment tag for missing syn names. 
 
@@ -26,6 +26,7 @@ Working json comment tag for missing syn names.
 "synonymName": ""
 }
 ```
+
 
 ### Wrong Group 
 
