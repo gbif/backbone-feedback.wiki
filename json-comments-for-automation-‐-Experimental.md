@@ -31,7 +31,6 @@ Working json comment tag for missing syn names.
 
 ```json 
 // json for auto-checking
-// json for auto-checking
 {
 "name": "Alphocoris spec Linnavuori, 1984",
 "wrongGroup": "Plumbaginaceae",
