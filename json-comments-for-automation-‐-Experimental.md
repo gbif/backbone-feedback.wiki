@@ -22,8 +22,8 @@ Working json comment tag for missing syn names.
 ```json 
 // json for auto-checking
 {
-"parentName": ""
-"synName": ""
+"acceptedName": ""
+"synonymName": ""
 }
 ```
 
