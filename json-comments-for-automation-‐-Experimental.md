@@ -29,6 +29,17 @@ Working json comment tag for missing syn names.
 }
 ```
 
+### Rank Change
+
+```json 
+// json for auto-checking
+{
+"name": "Alphocoris spec Linnavuori, 1984",
+"wrongRank": "Plumbaginaceae",
+"rightRank": null
+}
+```
+
 ### Wrong Group 
 
 ```json 
