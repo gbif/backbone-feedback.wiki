@@ -14,6 +14,16 @@ A github action script could then be written to periodically (after a backbone b
 }
 ```
 
+### wrong name
+
+Name should not exist at all. 
+
+```json
+// json for auto-checking
+{
+"badName": ""
+}
+```
 
 ### Synonym 
 
