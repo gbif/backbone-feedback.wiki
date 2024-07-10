@@ -17,6 +17,8 @@ A github action script could then be written to periodically (after a backbone b
 
 ### Synonym 
 
+I haven't found a good structure that works for working with synonyms. 
+
 Working json comment tag for missing syn names. 
 
 ```json 
@@ -26,7 +28,6 @@ Working json comment tag for missing syn names.
 "synonymName": ""
 }
 ```
-
 
 ### Wrong Group 
 
