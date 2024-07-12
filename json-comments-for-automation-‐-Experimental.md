@@ -6,6 +6,8 @@ If multiple proposed changes are found in one issue, one can use a json array.
 
 A github action script could then be written to periodically (after a backbone build), to scan the issues to see if the changes have been applied.
 
+FYI these json descriptions are only for describing the problem in an structured clear way, and do not have any effect on what actual gets changed in the backbone. 
+
 ### Name Change 
 
 ```json
