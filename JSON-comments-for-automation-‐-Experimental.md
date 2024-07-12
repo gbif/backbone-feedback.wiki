@@ -13,11 +13,14 @@ FYI these json descriptions are only for describing the problem in an structured
 
 The GBIF backbone is usually only updated 1 or 2 times per year. Therefore, issues that are fixed at source can often remain unchanged in the backbone for many months. Also there can be complexities in the backbone building process (such as checklist priority or COL updates), which means a given source might not make into a new build even though it was updated. 
 
+### JSON comment working examples
+
+Below are some working examples (subject to change) of ways to capture various backbone issues in a succinct, structured way. These are not meant to be a full description of the problem, but give just enough information to check if it has been fixed. 
 
 If multiple proposed changes are found in one issue, one can use a json array. 
 
 
-### Name Change 
+#### Name Change 
 
 ```json
 // json for auto-checking
@@ -27,7 +30,7 @@ If multiple proposed changes are found in one issue, one can use a json array.
 }
 ```
 
-### bad name
+#### bad name
 
 Name should not exist at all. 
 
@@ -38,7 +41,7 @@ Name should not exist at all.
 }
 ```
 
-### missing name
+#### missing name
 
 Name should exist 
 
@@ -49,7 +52,7 @@ Name should exist
 }
 ```
 
-### rank change
+#### rank change
 
 ```json 
 // json for auto-checking
@@ -60,7 +63,7 @@ Name should exist
 }
 ```
 
-### wrong group 
+#### wrong group 
 
 ```json 
 // json for auto-checking
