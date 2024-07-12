@@ -9,6 +9,10 @@ A github action script could then be written to periodically (after a backbone b
 
 FYI these json descriptions are only for describing the problem in an structured clear way, and do not have any effect on what actual gets changed in the backbone. 
 
+### Why isn't the issue closed even though it is fixed at source? 
+
+The GBIF backbone is usually only updated 1 or 2 times per year. Therefore, issues that are fixed at source can often remain unchanged in the backbone for many months. Also there can be complexities in the backbone building process (such as checklist priority or COL updates), which means a given source might not make into a new build even though it was updated. 
+
 
 If multiple proposed changes are found in one issue, one can use a json array. 
 
