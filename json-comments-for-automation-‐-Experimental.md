@@ -1,12 +1,17 @@
-Here I will put some rough ideas about automating issue checking and issue re-checking. 
+### Introduction
 
-Idea for standardizing name change feedback. We could capture simple name change feedback as a simple json object, perhaps as an issue comment to start off with. Then we could write a script that harvests this json to auto check if the name has been changed on GBIF. We would need some agreed vocabulary around backbone change types, like "nameChange", "higherTaxonChange" ...
+This document describes an experimental effort to describe backbone issues in a structured way **with as little ambiguity as possible**. The structure of the json comments is very likely to change. If you want describe your backbone-feedback using one of the structures here, feel free. Also feel free to ignore the comment altogether. 
 
-If multiple proposed changes are found in one issue, one can use a json array. 
+We are starting to describe simple changes using `json`. See some examples below. Not all issues are possible to describe in a clear way and some are too complex to describe or it unclear what the right solution is.  
+
 
 A github action script could then be written to periodically (after a backbone build), to scan the issues to see if the changes have been applied.
 
 FYI these json descriptions are only for describing the problem in an structured clear way, and do not have any effect on what actual gets changed in the backbone. 
+
+
+If multiple proposed changes are found in one issue, one can use a json array. 
+
 
 ### Name Change 
 
