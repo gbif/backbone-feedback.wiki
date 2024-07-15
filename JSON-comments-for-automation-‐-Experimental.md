@@ -29,6 +29,7 @@ If multiple proposed changes are found in one issue, one can use a json array.
 "proposedName": "Paradohertya trifascia Bethune-Baker, 1904"
 }
 ```
+[why is this here?](https://github.com/gbif/backbone-feedback/wiki/JSON-comments-for-automation-%E2%80%90-Experimental)
 
 #### bad name
 
@@ -40,6 +41,7 @@ Name should not exist at all.
 "badName": ""
 }
 ```
+[why is this here?](https://github.com/gbif/backbone-feedback/wiki/JSON-comments-for-automation-%E2%80%90-Experimental)
 
 #### missing name
 
@@ -51,6 +53,7 @@ Name should exist
 "missingName": ""
 }
 ```
+[why is this here?](https://github.com/gbif/backbone-feedback/wiki/JSON-comments-for-automation-%E2%80%90-Experimental)
 
 #### rank change
 
@@ -62,6 +65,7 @@ Name should exist
 "rightRank": null
 }
 ```
+[why is this here?](https://github.com/gbif/backbone-feedback/wiki/JSON-comments-for-automation-%E2%80%90-Experimental)
 
 #### wrong group 
 
@@ -73,6 +77,6 @@ Name should exist
 "rightGroup": null
 }
 ```
-
+[why is this here?](https://github.com/gbif/backbone-feedback/wiki/JSON-comments-for-automation-%E2%80%90-Experimental)
 
  
