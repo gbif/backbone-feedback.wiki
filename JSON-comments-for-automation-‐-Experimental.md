@@ -90,7 +90,7 @@ Still working on some good tags for synonym related issues. Will put some ideas 
 {
 "name": "",
 "wrongStatus": "SYNONYM",
-"rightGroup": "ACCEPTED"
+"rightStatus": "ACCEPTED"
 }
 ```
 [why is this here?](https://github.com/gbif/backbone-feedback/wiki/JSON-comments-for-automation-%E2%80%90-Experimental)
