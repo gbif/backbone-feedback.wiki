@@ -79,4 +79,19 @@ Name should exist
 ```
 [why is this here?](https://github.com/gbif/backbone-feedback/wiki/JSON-comments-for-automation-%E2%80%90-Experimental)
 
+### syn issues
+
+Still working on some good tags for synonym related issues. Will put some ideas here. 
+
+#### wrong status 
+
+```json 
+// json for auto-checking
+{
+"name": "",
+"wrongStatus": "SYNONYM",
+"rightGroup": "ACCEPTED"
+}
+```
+[why is this here?](https://github.com/gbif/backbone-feedback/wiki/JSON-comments-for-automation-%E2%80%90-Experimental)
  
