@@ -89,6 +89,7 @@ Still working on some good tags for synonym related issues. Will put some ideas 
 // json for auto-checking
 {
 "name": "",
+"wrongParent": null,
 "wrongStatus": "SYNONYM",
 "rightStatus": "ACCEPTED"
 }
