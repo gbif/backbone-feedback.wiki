@@ -96,21 +96,4 @@ Still working on some good tags for synonym related issues. Will put some ideas 
 [why is this here?](https://github.com/gbif/backbone-feedback/wiki/JSON-comments-for-automation-%E2%80%90-Experimental)
  
 
-### syn relationship 
-
-`null` meaning there should be no relationship. 
-
-```json 
-// json for auto-checking
-{
-"status": null,
-"acceptedName": "Orthops kalmii (Linnaeus, 1758)",
-"synName": "Codophila varia (Fabricius, 1787)"
-}
-```
-[why is this here?](https://github.com/gbif/backbone-feedback/wiki/JSON-comments-for-automation-%E2%80%90-Experimental)
-
-
-
-
 
