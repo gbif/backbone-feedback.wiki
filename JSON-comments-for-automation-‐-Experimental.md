@@ -90,6 +90,7 @@ Still working on some good tags for synonym related issues. Will put some ideas 
 {
 "name": "",
 "wrongParent": null,
+"rightParent" : null, 
 "wrongStatus": "SYNONYM",
 "rightStatus": "ACCEPTED"
 }
