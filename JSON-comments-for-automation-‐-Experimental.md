@@ -1,5 +1,7 @@
 ### Introduction
 
+> The tags are now being updated where possible to align with the latest X-release from checklistbank 
+
 This document describes an experimental effort to describe backbone issues in a structured way **with as little ambiguity as possible**. The structure of the json comments is very likely to change. If you want describe your backbone-feedback using one of the structures here, feel free. Also feel free to ignore the comment altogether. 
 
 We are starting to describe simple changes using `json`. See some examples below. Not all issues are possible to describe in a clear way and some are too complex to describe or it unclear what the right solution is.  
