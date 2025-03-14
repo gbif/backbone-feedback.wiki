@@ -99,5 +99,8 @@ Still working on some good tags for synonym related issues. Will put some ideas 
 ```
 [why is this here?](https://github.com/gbif/backbone-feedback/wiki/JSON-comments-for-automation-%E2%80%90-Experimental)
  
+### Autocheck
+
+I github actions script is run periodically to check and label issues according to their status on the latest x-release of checklistbank. 
 
 
