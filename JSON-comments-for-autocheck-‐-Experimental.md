@@ -6,7 +6,7 @@ This document describes an experimental effort to describe backbone issues (chec
 
 Not all issues are possible to describe in a clear way and some are too complex to describe or it unclear what the right solution is.  
 
-A GitHub actions script now periodically (after a new Xrelease build), scans the issues to see if the changes have been applied to the Xrelease. The issue will then get one of the following labels: 
+A GitHub actions script now periodically (after a new Xrelease build) scans the issues to see if the changes have been applied to the Xrelease. The issue will then get one of the following labels: 
 
 * **autocheck - issue open on xRelease** : The issue is assessed to be open based on the JSON comment
 * **autocheck - issue closed on xRelease** : The issue is assessed to be closed based on the JSON comment
