@@ -87,7 +87,7 @@ The `name` is in the wrong higher taxonomic group. If the name doesn't appear in
 
 ### syn issues
 
-Wrong status is used to handel most synonymy issues. `wrongParent` is the accepted name that the `name` should **not** be tied to. `rightParent` is accepted name that the `name` should be linked to. Similarly, `rightStatus`\`wrongStatus` describes the status of the `name`. 
+Wrong status is used to handel most synonymy issues. `wrongParent` is the accepted name that the `name` should **not** be tied to. `rightParent` is accepted name that the `name` should be linked to. Similarly, `rightStatus` and `wrongStatus` describes the status of the `name`. 
 
 #### wrong status 
 
