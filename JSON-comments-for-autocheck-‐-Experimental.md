@@ -73,7 +73,7 @@ Name should exist. Issue is considered closed if the name appears in the Xreleas
 
 #### wrong group 
 
-The `name` is in the wrong higher taxonomic group. If the name doesn't appear in the Xrelease, it will get the label **autocheck - status unclear on xRelease**. Issue is considered closed if `name` either **does not** `wrongGroup` or has `rightGroup` in its higher classification.  
+The `name` is in the wrong higher taxonomic group. If the name doesn't appear in the Xrelease, it will get the label **autocheck - status unclear on xRelease**. Issue is considered closed if `name` either **does not** appear in `wrongGroup` or has `rightGroup` in its higher classification.  
 
 ```json 
 // json for auto-checking
