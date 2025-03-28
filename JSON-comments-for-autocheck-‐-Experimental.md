@@ -2,6 +2,8 @@
 
 > The tags are now updated where possible to align with the latest X-release from checklistbank 
 
+> Note : The JSON comments are only for describing the problem in an clear, structured clear way, and do not have any effect on what actual gets changed in the backbone/Xrelease.  
+
 This document describes an experimental effort to describe backbone issues (checklistbank Xrelease) in a structured way **with as little ambiguity as possible**. We now describe requests for correction to the backbone (checklistbank Xrelease) using `JSON`. If you want describe your backbone-feedback using one of the `JSON` structures below here, feel free. **Also feel free to ignore the comment altogether**. 
 
 Not all issues are possible to describe in a clear way and some are too complex to describe or it unclear what the right solution is.  
@@ -11,8 +13,6 @@ A GitHub actions script now periodically (after a new Xrelease build) scans the 
 * **autocheck - issue open on xRelease** : The issue is assessed to be open based on the JSON comment
 * **autocheck - issue closed on xRelease** : The issue is assessed to be closed based on the JSON comment
 * **autocheck - status unclear on xRelease** : There is some error. Usually this means there is a bug in the autocheck script or the name doesn't exist in the Xrelease. 
-
-> Note : The JSON comments are only for describing the problem in an clear, structured clear way, and do not have any effect on what actual gets changed in the backbone/Xrelease.  
 
 ### Why isn't the issue closed even though it is fixed at source? 
 
