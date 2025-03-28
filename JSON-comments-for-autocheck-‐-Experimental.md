@@ -6,36 +6,25 @@ This document describes an experimental effort to describe backbone issues (chec
 
 Not all issues are possible to describe in a clear way and some are too complex to describe or it unclear what the right solution is.  
 
-A github action script could then be written to periodically (after a new Xrelease build), to scan the issues to see if the changes have been applied.
+A GitHub actions script now periodically (after a new Xrelease build), scans the issues to see if the changes have been applied to the Xrelease. The issue will then get one of the following labels: 
 
-FYI these json descriptions are only for describing the problem in an structured clear way, and do not have any effect on what actual gets changed in the backbone or Xrelease. 
+* **autocheck - issue open on xRelease** : The issue is assessed to be open based on the JSON comment
+* **autocheck - issue closed on xRelease** : The issue is assessed to be closed based on the JSON comment
+* **autocheck - status unclear on xRelease** : There is some error. Usually this means there is a bug in the autocheck script or the name doesn't exist in the Xrelease. 
+
+> Note : The JSON comments are only for describing the problem in an clear, structured clear way, and do not have any effect on what actual gets changed in the backbone/Xrelease.  
 
 ### Why isn't the issue closed even though it is fixed at source? 
 
 The GBIF backbone is usually only updated 1 or 2 times per year. Therefore, issues that are fixed at source can often remain unchanged in the backbone for many months. Also there can be complexities in the backbone building process (such as checklist priority), which means a given change might not make into a new build even though it was updated. 
 
-### Autocheck
+### JSON comment working options 
 
-I github actions script is run periodically to check and label issues according to their status on the latest Xrelease of checklistbank. 
-
-
-### Issue labels 
-
-autocheck - issue open on xRelease
-autocheck - issue closed on xRelease
-autocheck - status unclear on xRelease
-
-
-### JSON comment working examples
-
-Below are some working examples (subject to change) of ways to capture various backbone issues in a succinct, structured way. These are not meant to be a full description of the problem, but give just enough information to check if it has been fixed. 
-
-
-
-```
-
+Below are some working options to capture various backbone issues in a succinct, structured way. These are not meant to be a full description of the problem, but give just enough information to check if it has been fixed. 
 
 #### Name Change 
+
+The name should be changed or there is some misspelling. The issue is considered closed if the `currentName` is either not found in the Xrelease or is properly synonymized with the `proposedName`. 
 
 ```json
 // json for auto-checking
@@ -48,7 +37,7 @@ Below are some working examples (subject to change) of ways to capture various b
 
 #### bad name
 
-Name should not exist at all. 
+Name should not exist at all. Issue is considered closed if it does not appear in the Xrelease. 
 
 ```json
 // json for auto-checking
@@ -60,7 +49,7 @@ Name should not exist at all.
 
 #### missing name
 
-Name should exist 
+Name should exist. Issue is considered closed if the name appears in the Xrelease. 
 
 ```json
 // json for auto-checking
@@ -84,6 +73,8 @@ Name should exist
 
 #### wrong group 
 
+The `name` is in the wrong higher taxonomic group. If the name doesn't appear in the Xrelease, it will get the label **autocheck - status unclear on xRelease**. Issue is considered closed if `name` either **does not** `wrongGroup` or has `rightGroup` in its higher classification.  
+
 ```json 
 // json for auto-checking
 {
@@ -96,7 +87,7 @@ Name should exist
 
 ### syn issues
 
-Still working on some good tags for synonym related issues. Will put some ideas here. 
+Wrong status is used to handel most synonymy issues. `wrongParent` is the accepted name that the `name` should **not** be tied to. `rightParent` is accepted name that the `name` should be linked to. Similarly, `rightStatus`\`wrongStatus` describes the status of the `name`. 
 
 #### wrong status 
 
