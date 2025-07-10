@@ -2,7 +2,7 @@
 
 > The tags are now updated where possible to align with the latest X-release from checklistbank 
 
-> Note : The JSON comments are only for describing the problem in an clear, structured way, and do not have any effect on what actual gets changed in the backbone/Xrelease.  
+> Note : The JSON comments are only for describing the problem in an clear, structured way, and do not have any effect on what actually gets changed in the backbone/Xrelease.  
 
 This document describes an experimental effort to describe backbone issues (checklistbank Xrelease) in a structured way **with as little ambiguity as possible**. We now describe requests for correction to the backbone using `JSON`. If you want describe your backbone-feedback using one of the `JSON` structures below here, feel free. **Also feel free to ignore the comment altogether**. 
 
