@@ -8,7 +8,7 @@ A GitHub actions script now periodically scans the issues to see if the changes 
 
 * **autocheck - issue open on COL** : The issue is assessed to be open based on the JSON comment
 * **autocheck - issue closed on COL** : The issue is assessed to be closed based on the JSON comment
-* **autocheck - status unclear on COL** : There is some error. Usually this means there is a bug in the autocheck script or the name doesn't exist in the Xrelease. 
+* **autocheck - issue unclear on COL** : There is some error. Usually this means there is a bug in the autocheck script or the name doesn't exist in the Xrelease. 
 
 ### Why isn't the issue closed even though it is fixed at source? 
 
