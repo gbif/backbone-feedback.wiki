@@ -19,7 +19,7 @@ A GitHub actions script now periodically scans the issues to see if the changes 
 
 ### JSON comment working options 
 
-Names are always compared using the full scientific authorship, so when constructing your `JSON` assertions, always use the canonical name and authorship. 
+Names are always compared using the full **scientific authorship**, so when constructing your `JSON` assertions, always use the canonical name and authorship. 
 
 #### Name Change 
 
@@ -126,5 +126,6 @@ If multiple proposed changes are found in one issue, one can use a `JSON` array.
 
 #### Tips for creating good JSON comments 
 
-`null` should be used when  
+`null` should be used when the information is not known 
 
+When getting "unclear" label on an issue because of a missing name, it is usually a good a idea to also add a `missingName` assertion as well. Then the issue will resolve to "open", and it more explicit about what actually needs to be fixed. 
