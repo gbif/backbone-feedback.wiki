@@ -127,10 +127,14 @@ If multiple proposed changes are found in one issue, one can use a `JSON` array.
 ### Tips for creating good JSON comments 
 
 * When information is not known, use `null`. For example, if the user didn't supply the `rightGroup` or `rightParent` or `rightStatus`, just fill in `null` for those values. 
-* When getting "unclear" label on an issue because of a missing name, it is usually a good a idea to also add a `missingName` assertion as well. Then the issue will resolve to "open", and it more explicit about what actually needs to be fixed. 
+* When getting "unclear" label on an issue because of a missing name, it is usually a good a idea to also add a `missingName` assertion as well. Then the issue will resolve to "open", and it is more explicit about what actually needs to be fixed. 
 * Better to over-describe an issue than to under-describe, so if in doubt add more assertions to the `JSON ARRAY`. 
 * Most taxonomic issues can be described using one of or a combination of patterns listed above, but occasionally there can be complicated issues that cannot be described. 
 * Use the full scientific name with authorship. 
+* Put the examples, in your GitHub saved replies to quickly generate the correct template. 
+* Always include the "Why is this here?" link, so that other users know why that comment exists. 
  
+
+
 
 
