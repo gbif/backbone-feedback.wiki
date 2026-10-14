@@ -2,13 +2,19 @@
 
 In this document we describe our backbone feedback automation system. This is an ongoing effort to describe taxonomic issues in a structured way that can be machine checked. We now describe requests for correction to the backbone using assertions written a `JSON` comment. 
 
-Not all issues are possible to describe in a clear way and some are too complex to describe or it unclear what the right solution is.  
+Note, that just because we have written a `JSON` description of the issue, doesn't mean we described it in the right way or that the original comment is correct. The structured `JSON` comments merely exist to describe the issue in a clear, machine-readable way. 
+
+Currently, we using this system to describe issues in two repositories: 
+1. https://github.com/CatalogueOfLife/data/issues
+2. https://github.com/gbif/backbone-feedback/issues
+
+https://github.com/gbif/backbone-feedback-automation
 
 A GitHub actions script now periodically scans the issues to see if the changes have been applied to the COL. The issue will then get one of the following labels: 
 
 * **autocheck - issue open on COL** : The issue is assessed to be open based on the JSON comment
 * **autocheck - issue closed on COL** : The issue is assessed to be closed based on the JSON comment
-* **autocheck - issue unclear on COL** : There is some error. Usually this means there is a bug in the autocheck script or the name doesn't exist in the Xrelease. 
+* **autocheck - issue unclear on COL** : There is some error. Usually this means there is a bug in the autocheck script or the name doesn't exist. 
 
 ### Why isn't the issue closed even though it is fixed at source? 
 
