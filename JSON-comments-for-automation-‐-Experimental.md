@@ -124,8 +124,7 @@ If multiple proposed changes are found in one issue, one can use a `JSON` array.
 ```
 [why is this here?](https://github.com/gbif/backbone-feedback/wiki/JSON-comments-for-automation-%E2%80%90-Experimental)
 
-#### Tips for creating good JSON comments 
+### Tips for creating good JSON comments 
 
-`null` should be used when the information is not known 
-
-When getting "unclear" label on an issue because of a missing name, it is usually a good a idea to also add a `missingName` assertion as well. Then the issue will resolve to "open", and it more explicit about what actually needs to be fixed. 
+* When information is not known, use `null`. For example, if the user didn't supply the `rightGroup` or `rightParent` or `rightStatus`, just fill in `null` for those values. 
+* When getting "unclear" label on an issue because of a missing name, it is usually a good a idea to also add a `missingName` assertion as well. Then the issue will resolve to "open", and it more explicit about what actually needs to be fixed. 
