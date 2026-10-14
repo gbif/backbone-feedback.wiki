@@ -2,7 +2,7 @@
 
 In this document we describe our **backbone feedback automation** system. This is an ongoing effort to describe taxonomic issues in a structured way that can be machine checked. We now describe requests for correction to the [Catalogue of Life](https://www.gbif.org/dataset/7ddf754f-d193-4cc9-b351-99906754a03b) using assertions written a `JSON` comment. 
 
-Note, that just because we have written a `JSON` description of the issue, doesn't mean we described it in the right way or that the original comment is correct. The structured `JSON` comments merely exist to describe the issue in a clear, machine-readable way. 
+> Note, that just because we have written a `JSON` description of the issue, doesn't mean we described it in the right way or that the original comment is correct. The structured `JSON` comments merely exist to describe the issue in a clear, machine-readable way. 
 
 Currently, we using this system to describe issues in two repositories: 
 1. https://github.com/CatalogueOfLife/data/issues
