@@ -90,7 +90,7 @@ The `name` is in the wrong higher taxonomic group. If the name doesn't appear in
 
 The structure below is used synonymy issues. `wrongParent` is the accepted name that the `name` should **not** be tied to. `rightParent` is accepted name that the `name` should be linked to. Similarly, `rightStatus` and `wrongStatus` describes the status of the `name`. 
 
-COL uses several variations for status: "provisionally accepted", "accepted order", "accepted genus", "synonym species", "ambiguous synonym" ... But the auto-check script ignores this nuance and rather normalizes these values to "synonym" and "accepted", so as to not over-burden the `JSON` comment annotator. It is ok to use `"rightStatus": "accepted order"` and other similar variations, but these (for now) are treated equivalently by the auto-checking script. 
+COL uses several variations for **status**: "provisionally accepted", "accepted order", "accepted genus", "synonym species", "ambiguous synonym" ... But the auto-check script ignores this nuance and rather normalizes these values to "synonym" and "accepted", so as to not over-burden the `JSON` comment annotator. It is ok to use `"rightStatus": "accepted order"` and other similar variations, but these (for now) are treated equivalently by the auto-checking script. 
  
 ```json 
 // json for auto-checking
