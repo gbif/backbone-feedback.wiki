@@ -113,8 +113,9 @@ COL uses several variations for **status**: "provisionally accepted", "accepted 
 "wrongBasionym": "",
 "rightBasionym": ""
 }
-[why is this here?](https://github.com/gbif/backbone-feedback/wiki/JSON-comments-for-automation-%E2%80%90-Experimental)
 ```
+[why is this here?](https://github.com/gbif/backbone-feedback/wiki/JSON-comments-for-automation-%E2%80%90-Experimental)
+
  
 #### ARRAY 
 
