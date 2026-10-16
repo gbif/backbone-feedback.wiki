@@ -103,6 +103,18 @@ COL uses several variations for **status**: "provisionally accepted", "accepted 
 }
 ```
 [why is this here?](https://github.com/gbif/backbone-feedback/wiki/JSON-comments-for-automation-%E2%80%90-Experimental)
+
+### basionym issues 
+
+```json
+// json for auto-checking
+{
+"name": "",
+"wrongBasionym": "",
+"rightBasionym": ""
+}
+[why is this here?](https://github.com/gbif/backbone-feedback/wiki/JSON-comments-for-automation-%E2%80%90-Experimental)
+```
  
 #### ARRAY 
 
