@@ -1,4 +1,7 @@
-# JSON comments for automation
+
+> This is a legacy document. Please refer to the documentation here: 
+https://github.com/gbif/backbone-feedback-automation/blob/master/JSON-comments-for-automation.md
+
 ### Introduction
 
 In this document we describe our **backbone feedback automation** system. This is an ongoing effort to describe taxonomic issues in a structured way that can be machine checked. We now describe requests for correction to the [Catalogue of Life](https://www.gbif.org/dataset/7ddf754f-d193-4cc9-b351-99906754a03b) using assertions written a `JSON` comment. 
@@ -33,7 +36,7 @@ The name should be changed or there is some misspelling. The issue is considered
 "proposedName": ""
 }
 ```
-[why is this here?](https://github.com/gbif/backbone-feedback/wiki/JSON-comments-for-automation-%E2%80%90-Experimental)
+[why is this here?](https://github.com/gbif/backbone-feedback-automation/blob/master/JSON-comments-for-automation.md)
 
 #### bad name
 
@@ -45,7 +48,7 @@ Name should not exist at all. Should only be used if the name should not be a sy
 "badName": ""
 }
 ```
-[why is this here?](https://github.com/gbif/backbone-feedback/wiki/JSON-comments-for-automation-%E2%80%90-Experimental)
+[why is this here?](https://github.com/gbif/backbone-feedback-automation/blob/master/JSON-comments-for-automation.md)
 
 #### missing name
 
@@ -57,7 +60,7 @@ Name should exist. Issue is considered closed if the name appears in the COL.
 "missingName": ""
 }
 ```
-[why is this here?](https://github.com/gbif/backbone-feedback/wiki/JSON-comments-for-automation-%E2%80%90-Experimental)
+[why is this here?](https://github.com/gbif/backbone-feedback-automation/blob/master/JSON-comments-for-automation.md)
 
 #### rank change
 
@@ -71,7 +74,7 @@ Name should exist. Issue is considered closed if the name appears in the COL.
 "rightRank": null
 }
 ```
-[why is this here?](https://github.com/gbif/backbone-feedback/wiki/JSON-comments-for-automation-%E2%80%90-Experimental)
+[why is this here?](https://github.com/gbif/backbone-feedback-automation/blob/master/JSON-comments-for-automation.md)
 
 #### wrong group 
 
@@ -85,7 +88,7 @@ The `name` is in the wrong higher taxonomic group. If the name doesn't appear in
 "rightGroup": null
 }
 ```
-[why is this here?](https://github.com/gbif/backbone-feedback/wiki/JSON-comments-for-automation-%E2%80%90-Experimental)
+[why is this here?](https://github.com/gbif/backbone-feedback-automation/blob/master/JSON-comments-for-automation.md)
 
 ### synonym issues
 
@@ -103,7 +106,7 @@ COL uses several variations for **status**: "provisionally accepted", "accepted 
 "rightStatus": "ACCEPTED"
 }
 ```
-[why is this here?](https://github.com/gbif/backbone-feedback/wiki/JSON-comments-for-automation-%E2%80%90-Experimental)
+[why is this here?](https://github.com/gbif/backbone-feedback-automation/blob/master/JSON-comments-for-automation.md)
 
 ### basionym issues 
 
@@ -115,7 +118,7 @@ COL uses several variations for **status**: "provisionally accepted", "accepted 
 "rightBasionym": ""
 }
 ```
-[why is this here?](https://github.com/gbif/backbone-feedback/wiki/JSON-comments-for-automation-%E2%80%90-Experimental)
+[why is this here?](https://github.com/gbif/backbone-feedback-automation/blob/master/JSON-comments-for-automation.md)
 
  
 #### ARRAY 
@@ -136,7 +139,7 @@ If multiple proposed changes are found in one issue, one can use a `JSON` array.
 }
 ]
 ```
-[why is this here?](https://github.com/gbif/backbone-feedback/wiki/JSON-comments-for-automation-%E2%80%90-Experimental)
+[why is this here?](https://github.com/gbif/backbone-feedback-automation/blob/master/JSON-comments-for-automation.md)
 
 ### Tips for creating good JSON comments 
 
